@@ -1,4 +1,7 @@
 {
+  "name": "svg-builder-esm",
+  "description": "Simple, chainable SVG-building tool for NodeJS and the browser, a copy of https://github.com/JoeChapman/svg-builder",
+  "version": "3.0.5",
   "main": "dist/index.mjs",
   "types": "dist/index.d.mjs",
   "scripts": {
@@ -12,10 +15,6 @@
       "test/"
     ]
   },
-  "license": "MIT",
-  "name": "svg-builder-esm",
-  "description": "Simple, chainable SVG-building tool for NodeJS and the browser, a copy of https://github.com/JoeChapman/svg-builder",
-  "version": "3.0.4",
   "keywords": [
     "svg",
     "svg-builder"
