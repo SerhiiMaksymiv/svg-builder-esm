@@ -1,0 +1,42 @@
+{
+  "main": "dist/index.mjs",
+  "types": "dist/index.d.mjs",
+  "scripts": {
+    "prebuild": "rimraf dist",
+    "build": "tsup"
+  },
+  "publishConfig": {
+    "ignore": [
+      "!dist/",
+      "src/",
+      "test/"
+    ]
+  },
+  "license": "MIT",
+  "name": "svg-builder",
+  "description": "Simple, chainable SVG-building tool for NodeJS and the browser, a copy of https://github.com/JoeChapman/svg-builder",
+  "version": "3.0.4",
+  "keywords": [
+    "svg",
+    "svg-builder"
+  ],
+  "files": [
+    "dist/**/*"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoeChapman/svg-builder"
+  },
+  "author": "JoeChapman",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.23",
+    "typescript": "^5.9.3",
+    "npmignore": "^0.3.1",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.5.0"
+  }
+}
